@@ -208,7 +208,7 @@ output = input + out_scale * decoder_output
 | `--num-dec-blocks` | 解码器残差块数量 |
 | `--grad-checkpoint-stride` | 残差块梯度检查点间隔，用于控制显存和计算开销 |
 
-## 模型特点概括
+## 模型主要提升内容概括
 
 该版本的 DehazeNet 不是单纯的卷积堆叠结构，而是在 CNN 局部建模基础上加入了两类注意力：
 
